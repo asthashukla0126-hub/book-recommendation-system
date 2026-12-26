@@ -7,7 +7,7 @@ Thank you for your interest in contributing! This project welcomes beginners and
 1. **Fork** this repository on GitHub.
 2. **Clone** your fork locally:
    ```bash
-   git clone https://github.com/YOUR-USERNAME/book-recommendation-system.git
+   git clone https://github.com/asthashuklaa/book-recommendation-system.git
    cd book-recommendation-system
    ```
 3. **Create a new branch** for your change:

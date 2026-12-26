@@ -68,7 +68,7 @@ book-recommendation-system/
 
 1. **Clone the repository:**
    ```bash
-   git clone https://github.com/asthashukla0126-hub/book-recommendation-system.git
+   git clone https://github.com/asthashuklaa/book-recommendation-system.git
    cd book-recommendation-system
    ```
 

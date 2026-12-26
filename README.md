@@ -4,6 +4,10 @@ An end-to-end Machine Learning project that recommends similar books and showcas
 
 > Built as a first end-to-end ML project focusing on clean data exploration, explainable algorithms (no Deep Learning), and beginner-friendly open-source practices.
 
+## Live Demo
+
+Try it live: **[astha-book-recommender.streamlit.app](https://astha-book-recommender.streamlit.app/)**
+
 ## Features
 
 - **Popular Top 50 Tab:** Ranks widely-read classics by average *explicit* rating (`1–10`) among books with at least `100` ratings (solving the cold-start problem for new visitors).
